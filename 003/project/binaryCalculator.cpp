@@ -76,7 +76,7 @@ static uint8_t divideBinary(uint8_t a, uint8_t b) {
     return a / b;
 }
 static std::pair<uint8_t, uint8_t> getInputs() {
-    uint8_t input1, input2;
+    int input1, input2;
 
     std::cout << "Enter the first number: ";
     std::cin >> input1;
